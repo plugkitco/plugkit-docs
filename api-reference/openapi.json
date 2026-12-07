@@ -12505,7 +12505,8 @@
             "enum": [
               "CREATOR",
               "PRO",
-              "DUO"
+              "DUO",
+              "SOLO"
             ],
             "description": "Plan to subscribe to.",
             "example": "PRO"
