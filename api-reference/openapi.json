@@ -12503,10 +12503,9 @@
           "plan": {
             "type": "string",
             "enum": [
+              "SOLO",
               "CREATOR",
-              "PRO",
-              "DUO",
-              "SOLO"
+              "PRO"
             ],
             "description": "Plan to subscribe to.",
             "example": "PRO"
