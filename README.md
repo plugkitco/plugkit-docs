@@ -65,7 +65,7 @@ More than 100 tools and three workflows (`publish`, `inbox`, `report`):
 
 ## Pricing
 
-Paid plans from $49/month, with a 7-day free trial. See
+Paid plans from $25/month, with a 7-day free trial. See
 [plugkit.co/pricing.md](https://www.plugkit.co/pricing.md).
 
 ## In this repository
