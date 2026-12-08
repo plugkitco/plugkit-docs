@@ -3,8 +3,8 @@
   "name": "co.plugkit/mcp",
   "title": "PlugKit",
   "description": "Let AI agents publish, reply to messages and comments, and read analytics on your social accounts.",
-  "version": "1.0.0",
-  "websiteUrl": "https://plugkit.co",
+  "version": "1.0.1",
+  "websiteUrl": "https://plugkit.co/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=listing",
   "repository": {
     "url": "https://github.com/plugkitco/plugkit-docs",
     "source": "github"

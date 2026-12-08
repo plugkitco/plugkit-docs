@@ -12,7 +12,7 @@ Raw files for forms that ask for a URL:
 | Field | Value |
 | --- | --- |
 | Name | PlugKit |
-| Website | https://plugkit.co |
+| Website | https://plugkit.co (in a listing, use the tagged link of that directory: see [Website link per directory](#website-link-per-directory)) |
 | Documentation | https://docs.plugkit.co |
 | MCP server URL | `https://api.plugkit.co/mcp` |
 | Transport | Streamable HTTP (remote, hosted; nothing to install) |
@@ -25,6 +25,32 @@ Raw files for forms that ask for a URL:
 | Terms | https://plugkit.co/terms |
 | Pricing | Paid: Solo $25/month (1 account), Creator $49/month, Pro $97/month. 7-day free trial (card required). https://www.plugkit.co/pricing.md |
 | License of this repo | MIT (documentation and listing files only; the server is a hosted service) |
+
+## Website link per directory
+
+Every listing that lets us set a website or homepage link uses a tagged link, so each directory's
+visits, signups, trials and payments show up on their own (row « Annuaires » of the acquisition
+page). One `utm_source` per directory, always `utm_medium=directory&utm_campaign=listing`:
+
+`https://plugkit.co/?utm_source=<slug>&utm_medium=directory&utm_campaign=listing`
+
+**Never tag the MCP server URL**: `https://api.plugkit.co/mcp` stays clean everywhere, it is what
+clients install.
+
+| Directory | `utm_source` | Where the link lives |
+| --- | --- | --- |
+| Official MCP Registry (Glama, PulseMCP and other mirrors inherit it) | `mcp-registry` | `websiteUrl` in [`/server.json`](../server.json) |
+| skills.sh | `skills-sh` | `homepage` in [`/skills/plugkit/SKILL.md`](../skills/plugkit/SKILL.md) |
+| ClawHub | `clawhub` | `homepage` of the published skill (published from a copy of `SKILL.md` with this slug) |
+| GitHub (this repo's homepage) | `github` | Repository settings → Website |
+| Glama | `glama` | If the connector page gets claimed; until then it shows the registry link |
+| mcp.so | `mcpso` | « Website » line of chatmcp/mcpso#8837 |
+| awesome-remote-mcp-servers | `awesome-remote` | Entry link in punkpeye/awesome-remote-mcp-servers#7100 |
+| mcpservers.org | `mcpservers` | Submission form |
+| grok-build.directory | `grok-build` | Plugin page |
+| AlternativeTo | `alternativeto` | Official website field |
+| ChatGPT apps directory | `chatgpt` | Website field of the app, at the next submission |
+| Docker MCP Catalog, Cline Marketplace, Gemini CLI extensions | — | No website field (they show the server URL or this repo) |
 
 ## Logo
 
