@@ -12503,7 +12503,6 @@
           "plan": {
             "type": "string",
             "enum": [
-              "SOLO",
               "CREATOR",
               "PRO"
             ],

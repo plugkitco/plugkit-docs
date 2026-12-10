@@ -9,38 +9,15 @@ analytics, webhooks, MCP — is included.
 
 ## Plans
 
-| | Solo | Creator | Pro |
-| --- | --- | --- | --- |
-| Price | **$25**/month | **$49**/month | **$97**/month |
-| Connected accounts included | 1 | 5 | 30 |
-| Beyond the quota | not allowed | not allowed | billed per account |
-
-In Europe, Solo is **25 €**/month.
+| | Creator | Pro |
+| --- | --- | --- |
+| Price | **$49**/month | **$97**/month |
+| Connected accounts included | 5 | 30 |
+| Beyond the quota | not allowed | billed per account |
 
 ```bash
 curl https://api.plugkit.co/v1/billing/plans -H "Authorization: Bearer sk_your_key"
 curl https://api.plugkit.co/v1/billing/subscription -H "Authorization: Bearer sk_your_key"
-```
-
-`GET /billing/plans` lists them, Solo first, priced in the caller's currency
-(`price_eur` appears for European callers):
-
-```json Response (trimmed)
-{
-  "currency": "eur",
-  "plans": [
-    {
-      "plan": "SOLO",
-      "label": "Solo",
-      "price_usd": 25,
-      "price_eur": 25,
-      "annual_price": 250,
-      "included_accounts": 1,
-      "extra_accounts_allowed": false
-    },
-    …
-  ]
-}
 ```
 
 Every account starts with a **7-day free trial**, with a card required at
@@ -52,40 +29,18 @@ otherwise the first payment is taken at the end of the trial.
 ### Annual billing
 
 Pass `"interval": "year"` to `POST /billing/checkout` to pay yearly: 12 months
-for the price of 10 — Solo is $250/year. Monthly is the default.
+for the price of 10. Monthly is the default.
 
 <Note>
   Creator subscriptions started before 2026-10-12 keep their original price of
   $29/month.
 </Note>
 
-### Solo and Creator are hard walls
+### Creator is a hard wall
 
-On Solo, the 2nd account isn't billed as an extra — it is **refused**, with a
-`402` (`account_quota_exceeded`) naming the limit and pointing at Creator
-(`details.upgrade_to: "CREATOR"`). On Creator, the same happens at the 6th
-account, pointing at Pro. That's deliberate: silently charging someone who
-connected one account too many is worse than telling them.
-
-```json
-{
-  "error": "The Solo plan includes 1 connected account and you already have 1. Upgrade to Creator ($49/month, 5 accounts) to connect more.",
-  "type": "billing_error",
-  "code": "account_quota_exceeded",
-  "details": {
-    "plan": "SOLO",
-    "connected_accounts": 1,
-    "included_accounts": 1,
-    "upgrade_to": "CREATOR",
-    "action_url": "…"
-  }
-}
-```
-
-If you hold more accounts than your plan includes — after moving down from
-Creator to Solo, say — actions are frozen with a `402`
-(`plan_account_quota_exceeded`) until you disconnect the extra accounts or
-upgrade.
+On Creator, the 6th account isn't billed as an extra — it is **refused**, with a
+`402` naming the limit and pointing at Pro. That's deliberate: silently charging
+someone who connected one account too many is worse than telling them.
 
 ### Pro overflows, in graduated bands
 

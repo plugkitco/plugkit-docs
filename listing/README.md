@@ -23,7 +23,7 @@ Raw files for forms that ask for a URL:
 | Support | contact@plugkit.co |
 | Privacy policy | https://plugkit.co/privacy |
 | Terms | https://plugkit.co/terms |
-| Pricing | Paid: Solo $25/month (1 account), Creator $49/month, Pro $97/month. 7-day free trial (card required). https://www.plugkit.co/pricing.md |
+| Pricing | Paid: Creator $49/month, Pro $97/month. 7-day free trial (card required). https://www.plugkit.co/pricing.md |
 | License of this repo | MIT (documentation and listing files only; the server is a hosted service) |
 
 ## Website link per directory
@@ -89,7 +89,7 @@ Brand color: `#FB4D17`.
 >
 > **Access control:** you choose read-only (`mcp:read`) or full access (`mcp:write`) on the consent screen; write tools are not even listed in a read-only session. Revoke any assistant from the dashboard. An assistant only sees the profiles and accounts of the PlugKit user it acts for.
 >
-> **Requirements:** a PlugKit account (paid plans from $25/month, 7-day free trial) with at least one connected social account.
+> **Requirements:** a PlugKit account (paid plans from $49/month, 7-day free trial) with at least one connected social account.
 
 ## Categories and tags
 
