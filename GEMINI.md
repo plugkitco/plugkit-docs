@@ -18,7 +18,8 @@ Ads ad accounts. The first time, run `/mcp auth plugkit` to sign in with OAuth.
    (2000 = 20.00). Never set `status: "ACTIVE"` without the user's approval of
    the amount and the audience.
 
-WhatsApp and Telegram send messages, not posts. A LinkedIn account is the
-member's profile. A Bluesky post is 300 characters at most.
+WhatsApp sends messages, not posts. Telegram posts to channels and groups, and
+has no inbox. A LinkedIn account is a member's profile or a company Page. A
+Bluesky post is 300 characters at most.
 
 Tool reference: https://docs.plugkit.co/mcp/tools

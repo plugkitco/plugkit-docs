@@ -107,8 +107,9 @@ Manage what is already on the channel. To publish a new video, use
 | `open_media_uploader` | read | Show a drop zone in the conversation, so files on the person's machine reach you without leaving the chat. Several at once, and it stays open for more. Use it instead of `create_media_upload` when you cannot run shell commands. |
 
 <Info>
-  WhatsApp and Telegram don't do posts — only messages. `whoami` returns the
-  capability matrix so the assistant can filter targets itself.
+  WhatsApp doesn't do posts — only messages. Telegram is the opposite: it posts
+  to channels and groups, but has no inbox. `whoami` returns the capability
+  matrix so the assistant can filter targets itself.
 </Info>
 
 ## Messaging

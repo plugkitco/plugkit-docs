@@ -59,9 +59,10 @@ Per-client steps: https://docs.plugkit.co/mcp/clients
    paused, budgets are in minor units (2000 = 20.00). Only set
    `status: "ACTIVE"` after the user approves the amount and the audience.
 
-Platform limits worth knowing: WhatsApp and Telegram send messages, not posts;
-a LinkedIn account is the member's profile (no messaging, no analytics); a
-Bluesky post is 300 characters at most.
+Platform limits worth knowing: WhatsApp sends messages, not posts;
+Telegram posts to channels and groups, and has no inbox; a LinkedIn account is
+a member's profile or a company Page (no messaging, and analytics only for
+posts published through PlugKit); a Bluesky post is 300 characters at most.
 
 Built-in workflows (MCP prompts): `publish`, `inbox`, `report`.
 

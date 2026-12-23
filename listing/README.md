@@ -75,7 +75,7 @@ Brand color: `#FB4D17`.
 
 > PlugKit connects AI assistants to the social accounts you link in your PlugKit workspace, through the platforms' official APIs. Point any MCP client at `https://api.plugkit.co/mcp`, sign in with OAuth, and the assistant can act on your accounts. There is nothing to install and no local process.
 >
-> **Networks:** Instagram, Facebook, TikTok, YouTube, X, LinkedIn (member profile), Bluesky, WhatsApp and Telegram, plus Meta Ads and Google Ads ad accounts. WhatsApp and Telegram carry messages, not posts.
+> **Networks:** Instagram, Facebook, TikTok, YouTube, X, LinkedIn (member profiles and company Pages), Bluesky, WhatsApp and Telegram, plus Meta Ads and Google Ads ad accounts. WhatsApp carries messages, not posts; Telegram publishes to channels and groups, with no inbox.
 >
 > **What the assistant can do (100+ tools):**
 > - Draft, schedule and publish posts with media, to one account or every account of a brand.
